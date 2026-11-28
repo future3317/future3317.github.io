@@ -1,8 +1,15 @@
 from scholarly import scholarly
 import jsonpickle
 import json
+import signal
 from datetime import datetime
 import os
+
+def _timeout_handler(signum, frame):
+    raise TimeoutError("scholarly request timed out")
+
+signal.signal(signal.SIGALRM, _timeout_handler)
+signal.alarm(420)  # fail fast if Google throttles/hangs the scraper
 
 author: dict = scholarly.search_author_id(os.environ['GOOGLE_SCHOLAR_ID'])
 scholarly.fill(author, sections=['basics', 'indices', 'counts', 'publications'])
