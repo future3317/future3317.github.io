@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Ruihan Liu | 刘睿涵"
-description              : "Personal homepage of Ruihan Liu (刘睿涵), Ph.D. student at Fudan University. Research interests: E(3)-equivariant neural networks, uncertainty quantification, AI for science, and LLM agents."
+description              : "Personal homepage of Ruihan Liu (刘睿涵), Ph.D. student at Fudan University. Research interests: AI for crystal, crystal world models (JEPA), and generative models."
 repository               : "future3317/future3317.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Ruihan Liu (刘睿涵)"
   avatar           : "images/photo.png"
-  bio              : "Ph.D. Student, Fudan University"
+  bio              : "Second-year Ph.D. Student, Fudan University"
   location         : "Shanghai, China"
   employer         :
   pubmed           :
