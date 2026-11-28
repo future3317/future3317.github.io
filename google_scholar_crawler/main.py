@@ -34,10 +34,10 @@ def fetch_with_serpapi():
         raise RuntimeError(f"SerpAPI error: {data['error']}")
     publications = {}
     for art in data.get("articles", []):
-        pub_id = f"{GOOGLE_SCHOLAR_ID}:{art.get('citation_id', art.get('title', ''))}"
+        pub_id = art.get("citation_id") or f"{GOOGLE_SCHOLAR_ID}:{art.get('title', '')}"
         publications[pub_id] = {"num_citations": art.get("cited_by", {}).get("value", 0)}
     return {
-        "name": data["name"],
+        "name": data["author"]["name"],
         "citedby": data["cited_by"]["table"][0]["citations"]["all"],
         "publications": publications,
     }
