@@ -80,5 +80,5 @@ I have one paper published in **npj Computational Materials (IF 13.1)** and one 
 
 
 # 💻 Technical Skills
-- **AI for Science / Deep Learning:** PyTorch, e3nn, GNN, E(3)-equivariant networks, uncertainty quantification, tensor prediction.
-- **LLM / Agent:** multi-agent orchestration, LLM extraction, evidence grounding.
+- **AI for Crystal / Geometric Deep Learning:** PyTorch, e3nn, GNN, E(3)-equivariant networks, crystal tensor property prediction.
+- **World Models / Generative Models:** JEPA-style representation learning, diffusion and flow-based generative modeling.
