@@ -12,11 +12,11 @@ redirect_from:
 
 Hi, I am **Ruihan Liu (刘睿涵)**, a second-year Ph.D. student in Computer Science and Technology at **Fudan University**, supervised by Prof. Jianbo Yu. Before that, I received my B.Eng. degree in Automation from **Beijing Institute of Technology** in 2025.
 
-My research lies at the intersection of **AI for Science** and **geometric deep learning**. I focus on building physically consistent models for crystalline materials and tensor-valued properties, with particular interest in:
+My research focuses on **AI for crystalline materials**, with particular interest in:
 
-- **E(3)-equivariant neural networks** for tensor property prediction (piezoelectric, dielectric, elasticity).
-- **Uncertainty quantification** on the SPD manifold under exact symmetry constraints.
-- **LLM agents and data infrastructure** for scientific literature mining and curated dataset construction.
+- **AI for crystal:** physically consistent, symmetry-aware models for crystal property prediction.
+- **Crystal world models:** JEPA-style world models for crystalline materials.
+- **Generative models:** generative modeling for scientific data and crystal generation.
 
 I have one paper published in **npj Computational Materials (IF 13.1)** and one paper accepted at **ICML 2026 (CCF-A)** as the first author.
 
